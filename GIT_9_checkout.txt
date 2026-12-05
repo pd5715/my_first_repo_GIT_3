@@ -1,0 +1,135 @@
+commit 5f3dd69bebd7bcb8e29acb4ac65ef395c0440a68
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:45:10 2026 +0100
+
+    Dodano GIT_9_reflog.txt
+
+commit e263c7368ad595d52be688e3d5690ee741eff61d
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:45:05 2026 +0100
+
+    Dodano GIT_9_reset.txt
+
+commit 975aa5d0335532f9d8ea305199d1cbd5de06a5bc
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:44:13 2026 +0100
+
+    Zaktualizowano GIT_8_cherry-pick_done.txt po cherry-pick
+
+commit d2d767fe847ad57b2dd61d8166f2954daf0ddacb
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:42:46 2026 +0100
+
+    Dodano GIT_8_cherry-pick.txt na test
+
+commit 4a79a6874547630e09a23c8c3a73dd57e7c6e462
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:43:03 2026 +0100
+
+    Dodano GIT_8_cherry-pick_done.txt
+
+commit 87c5d882fe00878ab478fd547f95c480ebfea8ab
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:42:34 2026 +0100
+
+    Dodano GIT_8_rebase.txt po scaleniu commitow
+
+commit b822365d6063be8ec1b46b5f1f49aa117b2d3b6d
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:39:55 2026 +0100
+
+    GIT_8: stan repozytorium
+    
+    GIT_8: uzupełnienie
+
+commit ea4b03eaa3d1d3c9aa9d5cb1cc081602352fb0be
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:39:41 2026 +0100
+
+    Przywrocono pliki branch i status ze stasha
+
+commit 985f946234498161ecf500d5d1d6e143c409445f
+Merge: 9e23d5b ef6fb51
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:39:08 2026 +0100
+
+    Merge branch 'test'
+
+commit ef6fb51fe81415dfc89dc45254166ef498b155b0
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:39:06 2026 +0100
+
+    Dodano GIT_8_diff.txt na galezi test
+
+commit 2b8eb14b6a4f138d9eebc04f6a547de02aa3c859
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:39:03 2026 +0100
+
+    Dodano GIT_8_log.txt na galezi test
+
+commit 9e23d5b3954abc5d08986d72aa343233cbeed4c9
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:38:56 2026 +0100
+
+    Dodano liste stasha (GIT_8)
+
+commit d8d2999dcf0f54952f1964118243ada9e9007768
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:34:25 2026 +0100
+
+    Dodano plik GIT_7_branch.txt
+
+commit a7ec3bb13aeb4193b44280aa8c639d6b9fcf9c84
+Merge: 38cb409 52c0cd9
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:34:22 2026 +0100
+
+    Rozwiazano konflikt przy scalaniu galezi test
+
+commit 52c0cd95a0e1da63c110d39b7c6694ab6de87099
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:34:08 2026 +0100
+
+    Dopisek powodujacy konflikt na test
+
+commit 38cb40990d7a79a426a3c7bfe039d0bcee3ebb61
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:34:00 2026 +0100
+
+    Dopisek o galeziach i konfliktach na main
+
+commit 4baa3ddf222b5d40f712999591d45b688603b3a6
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:33:46 2026 +0100
+
+    Dodano pliki ls, status i log na galezi test
+
+commit 0ead34cabe45f63a062f0f277d1334cadee9b2dc
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:31:10 2026 +0100
+
+    Dodano plik GIT_5_diff.txt z opisem zmian z git diff
+
+commit cf45715dff0c25e35db952ea68c8f576ac449d2a
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:29:56 2026 +0100
+
+    Dodano plik README.md
+
+commit 56088fcebe5016ca64961826ba6f066b8c4f1ac0
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:29:41 2026 +0100
+
+    Zaktualizowano pliki statusu i przywrocono GIT_4_status1.txt
+
+commit 861984e8d8a3534d2a561f7b7c21369d172993f6
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:28:47 2026 +0100
+
+    Dodano pliki ze statusem repozytorium
+
+commit 8bce12f9eaf1bd2c2c78b9b29a8b50bd868e0935
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:28:01 2026 +0100
+
+    Dodano GIT_2_version.txt oraz GIT_1_idea.txt
