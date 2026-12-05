@@ -1,0 +1,40 @@
+e263c73 HEAD@{0}: commit: Dodano GIT_9_reset.txt
+975aa5d HEAD@{1}: reset: moving to HEAD~1
+5bcb859 HEAD@{2}: commit: GIT_9: historia przed resetem
+975aa5d HEAD@{3}: commit: Zaktualizowano GIT_8_cherry-pick_done.txt po cherry-pick
+d2d767f HEAD@{4}: cherry-pick: Dodano GIT_8_cherry-pick.txt na test
+4a79a68 HEAD@{5}: checkout: moving from main to main
+4a79a68 HEAD@{6}: commit: Dodano GIT_8_cherry-pick_done.txt
+87c5d88 HEAD@{7}: checkout: moving from test to main
+18b9b1a HEAD@{8}: commit: Dodano GIT_8_cherry-pick.txt na test
+ef6fb51 HEAD@{9}: checkout: moving from main to test
+87c5d88 HEAD@{10}: commit: Dodano GIT_8_rebase.txt po scaleniu commitow
+b822365 HEAD@{11}: rebase (finish): returning to refs/heads/main
+b822365 HEAD@{12}: rebase (squash): GIT_8: stan repozytorium
+dee3623 HEAD@{13}: rebase (start): checkout HEAD~2
+560ceda HEAD@{14}: commit: GIT_8: uzupełnienie
+dee3623 HEAD@{15}: commit: GIT_8: stan repozytorium
+ea4b03e HEAD@{16}: commit: Przywrocono pliki branch i status ze stasha
+985f946 HEAD@{17}: reset: moving to HEAD
+985f946 HEAD@{18}: merge test: Merge made by the 'ort' strategy.
+9e23d5b HEAD@{19}: checkout: moving from test to main
+ef6fb51 HEAD@{20}: commit: Dodano GIT_8_diff.txt na galezi test
+2b8eb14 HEAD@{21}: commit: Dodano GIT_8_log.txt na galezi test
+52c0cd9 HEAD@{22}: checkout: moving from main to test
+9e23d5b HEAD@{23}: commit: Dodano liste stasha (GIT_8)
+d8d2999 HEAD@{24}: reset: moving to HEAD
+d8d2999 HEAD@{25}: checkout: moving from main to main
+d8d2999 HEAD@{26}: commit: Dodano plik GIT_7_branch.txt
+a7ec3bb HEAD@{27}: commit (merge): Rozwiazano konflikt przy scalaniu galezi test
+38cb409 HEAD@{28}: checkout: moving from test to main
+52c0cd9 HEAD@{29}: commit: Dopisek powodujacy konflikt na test
+4baa3dd HEAD@{30}: checkout: moving from main to test
+38cb409 HEAD@{31}: commit: Dopisek o galeziach i konfliktach na main
+0ead34c HEAD@{32}: checkout: moving from test to main
+4baa3dd HEAD@{33}: commit: Dodano pliki ls, status i log na galezi test
+0ead34c HEAD@{34}: checkout: moving from main to test
+0ead34c HEAD@{35}: commit: Dodano plik GIT_5_diff.txt z opisem zmian z git diff
+cf45715 HEAD@{36}: commit: Dodano plik README.md
+56088fc HEAD@{37}: commit: Zaktualizowano pliki statusu i przywrocono GIT_4_status1.txt
+861984e HEAD@{38}: commit: Dodano pliki ze statusem repozytorium
+8bce12f HEAD@{39}: commit (initial): Dodano GIT_2_version.txt oraz GIT_1_idea.txt
