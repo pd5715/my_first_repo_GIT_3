@@ -1,0 +1,11 @@
+*   a7ec3bb Rozwiazano konflikt przy scalaniu galezi test
+|\  
+| * 52c0cd9 Dopisek powodujacy konflikt na test
+| * 4baa3dd Dodano pliki ls, status i log na galezi test
+* | 38cb409 Dopisek o galeziach i konfliktach na main
+|/  
+* 0ead34c Dodano plik GIT_5_diff.txt z opisem zmian z git diff
+* cf45715 Dodano plik README.md
+* 56088fc Zaktualizowano pliki statusu i przywrocono GIT_4_status1.txt
+* 861984e Dodano pliki ze statusem repozytorium
+* 8bce12f Dodano GIT_2_version.txt oraz GIT_1_idea.txt
