@@ -1,0 +1,3 @@
+Rozszyfrowanie zmian z polecenia git diff (porownanie commitow 7ce8bc30084bd3246cc291e5e8aab0505526c567 oraz aa48d7393577c063b6714bb2894e7adf0dfc75dd):
+1. Utworzono nowy plik drugi_plik.txt (tryb 100644) i dodano w nim tekst rozpoczynajacy sie od "Lorem ipsum dolor sit amet...".
+2. W porownaniu tym pojawia sie rowniez plik nowy_plik.txt z dodana linia "hello world" (wczesniej w historii byl dodany pusty, a nastepnie edytowany).
