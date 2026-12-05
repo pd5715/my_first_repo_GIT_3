@@ -1,3 +1,5 @@
+* d2d767f Dodano GIT_8_cherry-pick.txt na test
+* 4a79a68 Dodano GIT_8_cherry-pick_done.txt
 * 87c5d88 Dodano GIT_8_rebase.txt po scaleniu commitow
 * b822365 GIT_8: stan repozytorium
 * ea4b03e Przywrocono pliki branch i status ze stasha
