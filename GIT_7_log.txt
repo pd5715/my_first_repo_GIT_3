@@ -1,0 +1,29 @@
+commit 0ead34cabe45f63a062f0f277d1334cadee9b2dc
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:31:10 2026 +0100
+
+    Dodano plik GIT_5_diff.txt z opisem zmian z git diff
+
+commit cf45715dff0c25e35db952ea68c8f576ac449d2a
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:29:56 2026 +0100
+
+    Dodano plik README.md
+
+commit 56088fcebe5016ca64961826ba6f066b8c4f1ac0
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:29:41 2026 +0100
+
+    Zaktualizowano pliki statusu i przywrocono GIT_4_status1.txt
+
+commit 861984e8d8a3534d2a561f7b7c21369d172993f6
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:28:47 2026 +0100
+
+    Dodano pliki ze statusem repozytorium
+
+commit 8bce12f9eaf1bd2c2c78b9b29a8b50bd868e0935
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:28:01 2026 +0100
+
+    Dodano GIT_2_version.txt oraz GIT_1_idea.txt
