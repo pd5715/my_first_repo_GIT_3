@@ -1,0 +1,2 @@
+Przykład zastosowania GIT: wersjonowanie skryptów analizy danych i notatek projektowych.
+Pozwala śledzić wprowadzane zmiany, łatwo wrócić do poprzedniej wersji skryptu, gdy coś przestanie działać, oraz bezpiecznie testować nowe rozwiązania na osobnej gałęzi i mieć kopię na zdalnym repozytorium.
