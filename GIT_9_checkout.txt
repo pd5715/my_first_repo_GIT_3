@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 commit 5f3dd69bebd7bcb8e29acb4ac65ef395c0440a68
 Author: Klaudia <pd5715@pjwstk.edu.pl>
 Date:   Sat Dec 5 14:45:10 2026 +0100
@@ -9,6 +10,13 @@ Author: Klaudia <pd5715@pjwstk.edu.pl>
 Date:   Sat Dec 5 14:45:05 2026 +0100
 
     Dodano GIT_9_reset.txt
+=======
+commit 5bcb859a53c64d7389c1f1be59f60e9dc24cba5d
+Author: Klaudia <pd5715@pjwstk.edu.pl>
+Date:   Sat Dec 5 14:44:52 2026 +0100
+
+    GIT_9: historia przed resetem
+>>>>>>> skasowany-commit
 
 commit 975aa5d0335532f9d8ea305199d1cbd5de06a5bc
 Author: Klaudia <pd5715@pjwstk.edu.pl>
