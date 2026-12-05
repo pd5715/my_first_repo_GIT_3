@@ -1,0 +1,16 @@
+b822365 GIT_8: stan repozytorium
+ea4b03e Przywrocono pliki branch i status ze stasha
+985f946 Merge branch 'test'
+ef6fb51 Dodano GIT_8_diff.txt na galezi test
+2b8eb14 Dodano GIT_8_log.txt na galezi test
+9e23d5b Dodano liste stasha (GIT_8)
+d8d2999 Dodano plik GIT_7_branch.txt
+a7ec3bb Rozwiazano konflikt przy scalaniu galezi test
+52c0cd9 Dopisek powodujacy konflikt na test
+38cb409 Dopisek o galeziach i konfliktach na main
+4baa3dd Dodano pliki ls, status i log na galezi test
+0ead34c Dodano plik GIT_5_diff.txt z opisem zmian z git diff
+cf45715 Dodano plik README.md
+56088fc Zaktualizowano pliki statusu i przywrocono GIT_4_status1.txt
+861984e Dodano pliki ze statusem repozytorium
+8bce12f Dodano GIT_2_version.txt oraz GIT_1_idea.txt
